@@ -40,7 +40,7 @@ router.get("/", async (req, res) => {
     res.status(200).json(data.map(toApi));
   } catch (err) {
     console.error(err);
-    res.status(500).json({ message: "Server error" });
+    res.status(500).json({ message: "Server error", detail: err.message });
   }
 });
 
